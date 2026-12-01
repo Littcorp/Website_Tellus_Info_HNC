@@ -1,67 +1,69 @@
-header{
-    color:#000000;
+header {
+    color: #000000;
     text-align: center;
     font-size: 1.25rem;
     font-family: "Goergia", serif;
     margin-right: 150px;
     margin-left: 150px;
 }
-nav{
+nav {
     text-align: center;
     font-family: "Helvetica", sans-serif;
     font-size: 1.25rem;
     margin-right: 150px;
-    margin-left: 150px;    
+    margin-left: 150px;
 }
 
 /* headings */
-h1{
+h1 {
     margin-right: 150px;
-    margin-left: 150px;    
+    margin-left: 150px;
     font-family: "Georgia", serif;
 }
-h2{
+h2 {
     margin-right: 150px;
-    margin-left: 150px;    
+    margin-left: 150px;
     font-family: "Georgia", serif;
 }
-h3{
+h3 {
     margin-right: 150px;
-    margin-left: 150px;    
+    margin-left: 150px;
     font-family: "Georgia", serif;
 }
 
 /* Paragraphs (mostly) */
-strong{
+strong {
     font-size: 1.25rem;
     font-family: "Georgia", serif;
 }
-p{
+p {
     text-align: left;
+    font-size: 1.1rem;
     font-family: "Helvetica", sans-serif;
     margin-right: 150px;
     margin-left: 150px;
 }
-sub{
+sub {
+    font-family: "Helvetica", sans-serif;
     margin-right: 150px;
     margin-left: 150px;
 }
-ul{
+ul {
     margin-right: 150px;
-    margin-left: 150px;    
+    margin-left: 150px;
 }
-ol{
+ol {
     margin-right: 150px;
-    margin-left: 150px;      
+    margin-left: 150px;
 }
 
 /* Classes */
-.central_image{
+.central_image {
     text-align: center;
 }
 
 /* Tables */
-table{
+table {
     text-align: center;
-    font-family: "Helvetica", sans-serif;    
+    font-family: "Helvetica", sans-serif;
 }
